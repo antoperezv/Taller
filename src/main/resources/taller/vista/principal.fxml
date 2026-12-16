@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="taller.controlador.PrincipalController"
+      spacing="8" prefWidth="650" prefHeight="520">
+  <padding><Insets topRightBottomLeft="10"/></padding>
+  <FlowPane hgap="6" vgap="6">
+    <ComboBox fx:id="cmbTipo" promptText="Tipo"/>
+    <TextField fx:id="txtPatente" promptText="Patente"/>
+    <TextField fx:id="txtMarca" promptText="Marca"/>
+    <TextField fx:id="txtRut" promptText="RUT dueño"/>
+    <TextField fx:id="txtNombre" promptText="Nombre dueño"/>
+  </FlowPane>
+  <FlowPane hgap="6" vgap="6">
+    <Button text="Guardar" onAction="#guardar"/>
+    <Button text="Actualizar" onAction="#actualizar"/>
+    <Button text="Eliminar" onAction="#eliminar"/>
+    <Button text="Limpiar" onAction="#limpiar"/>
+    <Button text="Órdenes" onAction="#abrirOrdenes"/>
+    <Button text="Reporte" onAction="#reporte"/>
+  </FlowPane>
+  <TextField fx:id="txtBuscar" promptText="Buscar por patente, marca o dueño"/>
+  <TableView fx:id="tabla" VBox.vgrow="ALWAYS">
+    <columns>
+      <TableColumn fx:id="colPatente" text="Patente" prefWidth="150"/>
+      <TableColumn fx:id="colTipo" text="Tipo" prefWidth="150"/>
+      <TableColumn fx:id="colMarca" text="Marca" prefWidth="150"/>
+      <TableColumn fx:id="colDuenio" text="Dueño" prefWidth="150"/>
+    </columns>
+  </TableView>
+</VBox>
