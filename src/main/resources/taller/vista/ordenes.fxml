@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="taller.controlador.OrdenesController"
+      spacing="8" prefWidth="650" prefHeight="520">
+  <padding><Insets topRightBottomLeft="10"/></padding>
+  <Label fx:id="lblVehiculo"/>
+  <FlowPane hgap="6" vgap="6">
+    <ComboBox fx:id="cmbMecanico" promptText="Mecánico"/>
+    <Button text="Crear orden" onAction="#crear"/>
+  </FlowPane>
+  <FlowPane hgap="6" vgap="6">
+    <TextField fx:id="txtServicio" promptText="Servicio"/>
+    <TextField fx:id="txtPrecio" promptText="Precio"/>
+    <Button text="Agregar servicio" onAction="#agregarServicio"/>
+    <Button text="Cerrar orden" onAction="#cerrar"/>
+    <Button text="Eliminar orden" onAction="#eliminar"/>
+  </FlowPane>
+  <TableView fx:id="tabla" VBox.vgrow="ALWAYS">
+    <columns>
+      <TableColumn fx:id="colNumero" text="N°" prefWidth="150"/>
+      <TableColumn fx:id="colMecanico" text="Mecánico" prefWidth="150"/>
+      <TableColumn fx:id="colEstado" text="Estado" prefWidth="150"/>
+      <TableColumn fx:id="colTotal" text="Total" prefWidth="150"/>
+    </columns>
+  </TableView>
+</VBox>
